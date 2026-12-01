@@ -60,8 +60,8 @@ Requires: usb-moded
 # hammerhead, grouper, and maguro use this in scripts, so include for all
 Requires: rfkill
 
-# enable fingerprint reader
-Requires: sailfish-devicelock-fpd
+# Enable Gatekeeper with hardware-signed fingerprint authentication
+Requires: sailfish-devicelock-fpd-fingerprint
 Requires: sailfish-fpd
 
 # Enable home encryption
